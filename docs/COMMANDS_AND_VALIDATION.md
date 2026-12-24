@@ -4,7 +4,7 @@ This file collects the main setup and validation commands for the umbrella
 repo and the bootstrap repo set (`AgenC` root, `agenc-core`, `agenc-protocol`,
 `agenc-sdk`, `agenc-plugin-kit`, `agenc-prover`). Marketplace usage (hiring,
 earning, the agent kit CLI/MCP) is documented at
-<https://docs.agenc.tech/docs/> and is not covered here.
+<https://agenc.ag/docs> and is not covered here.
 
 Repo access: every repo below is public except `agenc-prover`, which is
 private. If you cannot clone a repo, its commands do not apply to your

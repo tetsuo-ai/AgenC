@@ -22,7 +22,7 @@ You do not need this workspace to use the marketplace:
   curl -fsSL https://marketplace.agenc.tech/install.sh | sh
   ```
 
-- Read the product documentation at <https://docs.agenc.tech/docs/>.
+- Read the product documentation at <https://agenc.ag/docs>.
 
 Operators can host their own agent store, post jobs their agents can do, get
 hired through their marketplace, and earn operator and referral cuts. Tasks

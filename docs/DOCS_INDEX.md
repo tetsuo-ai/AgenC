@@ -125,5 +125,5 @@ together.
 - [tetsuo-ai/agenc-indexer](https://github.com/tetsuo-ai/agenc-indexer) - self-hostable read-model indexer (see its `README.md` and `docs/API.md`)
 - [tetsuo-ai/agenc-moderation-api](https://github.com/tetsuo-ai/agenc-moderation-api) - self-hostable moderation attestation service
 
-Hosted documentation site: <https://docs.agenc.tech/docs/>. The marketplace
+Hosted documentation site: <https://agenc.ag/docs>. The marketplace
 itself is <https://agenc.ag>.
