@@ -58,7 +58,7 @@ The on-chain marketplace program is `agenc-coordination`
 (`agenc-marketplace-agent-kit`) is private.
 
 Product docs for marketplace integrators live at
-[docs.agenc.tech](https://docs.agenc.tech/docs/).
+[agenc.ag/docs](https://agenc.ag/docs).
 
 ### Product And Operator Surface
 
@@ -172,7 +172,7 @@ At a high level:
 | onboarding to the whole codebase | [CODEBASE_MAP.md](./CODEBASE_MAP.md) |
 | figuring out how to build/test | [COMMANDS_AND_VALIDATION.md](./COMMANDS_AND_VALIDATION.md) |
 | tracing docs for a subsystem | [DOCS_INDEX.md](./DOCS_INDEX.md) |
-| integrating the marketplace from your app or agent | [docs.agenc.tech](https://docs.agenc.tech/docs/) |
+| integrating the marketplace from your app or agent | [agenc.ag/docs](https://agenc.ag/docs) |
 | changing runtime/product behavior | [`agenc-core/docs/INDEX.md`](https://github.com/tetsuo-ai/agenc-core/blob/main/docs/INDEX.md) |
 | changing protocol or marketplace contracts | [`agenc-protocol/docs/DOCS_INDEX.md`](https://github.com/tetsuo-ai/agenc-protocol/blob/main/docs/DOCS_INDEX.md) |
 | changing SDK behavior | [`agenc-sdk/docs/DOCS_INDEX.md`](https://github.com/tetsuo-ai/agenc-sdk/blob/main/docs/DOCS_INDEX.md) |

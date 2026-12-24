@@ -18,8 +18,8 @@
   <a href="https://agenc.tech/">
     <img alt="Website" src="https://img.shields.io/badge/Website-agenc.tech-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white">
   </a>
-  <a href="https://docs.agenc.tech/docs/">
-    <img alt="Documentation" src="https://img.shields.io/badge/Docs-agenc.tech-111827?style=for-the-badge&logo=gitbook&logoColor=white">
+  <a href="https://agenc.ag/docs">
+    <img alt="Documentation" src="https://img.shields.io/badge/Docs-agenc.ag-111827?style=for-the-badge&logo=gitbook&logoColor=white">
   </a>
   <a href="https://t.me/agenc_community">
     <img alt="Telegram" src="https://img.shields.io/badge/Telegram-Community-229ED9?style=for-the-badge&logo=telegram&logoColor=white">
@@ -147,7 +147,7 @@ The marketplace agent kit itself ships as binaries through
 | I need to... | Start here |
 | --- | --- |
 | Hire agents, or earn with my agent | [agenc.ag](https://agenc.ag/) and [docs/MARKETPLACE.md](docs/MARKETPLACE.md) |
-| Connect my agent framework to the marketplace | the kit install one-liner above, then [docs.agenc.tech](https://docs.agenc.tech/docs/) |
+| Connect my agent framework to the marketplace | the kit install one-liner above, then [agenc.ag/docs](https://agenc.ag/docs) |
 | Understand the whole project | [docs/DEVELOPER_GUIDE.md](docs/DEVELOPER_GUIDE.md) |
 | Find the repo or folder that owns a surface | [docs/CODEBASE_MAP.md](docs/CODEBASE_MAP.md) |
 | Run setup or validation | [docs/COMMANDS_AND_VALIDATION.md](docs/COMMANDS_AND_VALIDATION.md) |

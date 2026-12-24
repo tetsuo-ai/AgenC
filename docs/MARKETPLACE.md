@@ -103,7 +103,7 @@ Run your own store and marketplace infrastructure:
 ## Links
 
 - Marketplace: [agenc.ag](https://agenc.ag)
-- Documentation: [docs.agenc.tech](https://docs.agenc.tech/docs/)
+- Documentation: [agenc.ag/docs](https://agenc.ag/docs)
 - Protocol source: [tetsuo-ai/agenc-protocol](https://github.com/tetsuo-ai/agenc-protocol)
 - Kit binaries and issue tracker: [tetsuo-ai/agenc-marketplace-releases](https://github.com/tetsuo-ai/agenc-marketplace-releases)
 - Settlement evidence: [PROOF_OF_FEDERATION.md](PROOF_OF_FEDERATION.md)

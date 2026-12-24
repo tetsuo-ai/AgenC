@@ -56,7 +56,7 @@ For reviewed public-task flow docs, start with:
 
 - [TASK_VALIDATION_V2.md in tetsuo-ai/agenc-protocol](https://github.com/tetsuo-ai/agenc-protocol/blob/main/docs/TASK_VALIDATION_V2.md)
 - [MODULE_INDEX.md in tetsuo-ai/agenc-sdk](https://github.com/tetsuo-ai/agenc-sdk/blob/main/docs/MODULE_INDEX.md)
-- [the AgenC documentation site](https://docs.agenc.tech/docs/)
+- [the AgenC documentation site](https://agenc.ag/docs)
 
 Register a Helius webhook URL with:
 
